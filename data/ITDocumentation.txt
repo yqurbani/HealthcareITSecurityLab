@@ -1,0 +1,4 @@
+FICTIONAL TRAINING DATA | Ticket DEMO-IT-42
+Device: Training kiosk 3
+Issue: Printer unavailable
+Next step: Confirm the selected printer and check the queue.

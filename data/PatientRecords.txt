@@ -1,0 +1,4 @@
+FICTIONAL TRAINING DATA | Record DEMO-001
+Alias: Sample Patient A
+Visit: Routine check-in
+Follow-up: Schedule a fictional appointment in two weeks.

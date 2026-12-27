@@ -1,0 +1,17 @@
+Folder,Role,Observed
+PatientRecords,Doctor,ReadWrite
+PatientRecords,Nurse,Read
+PatientRecords,Receptionist,Read
+PatientRecords,ITSupport,None
+MedicalReports,Doctor,ReadWrite
+MedicalReports,Nurse,ReadWrite
+MedicalReports,Receptionist,None
+MedicalReports,ITSupport,None
+Appointments,Doctor,Read
+Appointments,Nurse,Read
+Appointments,Receptionist,ReadWrite
+Appointments,ITSupport,None
+ITDocumentation,Doctor,None
+ITDocumentation,Nurse,None
+ITDocumentation,Receptionist,None
+ITDocumentation,ITSupport,ReadWrite

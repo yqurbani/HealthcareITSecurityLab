@@ -1,0 +1,17 @@
+Mode,Folder,Role,Expected,Observed,Status
+Demo,PatientRecords,Doctor,ReadWrite,ReadWrite,Match
+Demo,PatientRecords,Nurse,Read,Read,Match
+Demo,PatientRecords,Receptionist,None,Read,Review
+Demo,PatientRecords,ITSupport,None,None,Match
+Demo,MedicalReports,Doctor,ReadWrite,ReadWrite,Match
+Demo,MedicalReports,Nurse,Read,ReadWrite,Review
+Demo,MedicalReports,Receptionist,None,None,Match
+Demo,MedicalReports,ITSupport,None,None,Match
+Demo,Appointments,Doctor,Read,Read,Match
+Demo,Appointments,Nurse,Read,Read,Match
+Demo,Appointments,Receptionist,ReadWrite,ReadWrite,Match
+Demo,Appointments,ITSupport,None,None,Match
+Demo,ITDocumentation,Doctor,None,None,Match
+Demo,ITDocumentation,Nurse,None,None,Match
+Demo,ITDocumentation,Receptionist,None,None,Match
+Demo,ITDocumentation,ITSupport,ReadWrite,ReadWrite,Match

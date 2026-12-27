@@ -1,0 +1,3 @@
+FICTIONAL TRAINING DATA | Schedule for Demo Clinic
+09:00  DEMO-001   Routine check-in  Room A
+10:30  DEMO-002   Follow-up         Room B

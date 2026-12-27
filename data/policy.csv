@@ -1,0 +1,5 @@
+Folder,Doctor,Nurse,Receptionist,ITSupport
+PatientRecords,ReadWrite,Read,None,None
+MedicalReports,ReadWrite,Read,None,None
+Appointments,Read,Read,ReadWrite,None
+ITDocumentation,None,None,None,ReadWrite
